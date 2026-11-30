@@ -1,3 +1,5 @@
+- Updates project to PHP 8.6
+
 1.2.7 - 2026-10-27 14:46
 ------------------------
 - Updates composer + README
